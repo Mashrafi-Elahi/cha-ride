@@ -1,0 +1,15 @@
+# build output (regenerate with: python3 tools/build.py)
+dist/
+# test renders and scratch
+shots/
+logs
+*.log
+node_modules/
+.DS_Store
+__pycache__/
+# the original reference project is kept locally, not committed
+ref-thetearide/
+
+# private local files (never commit)
+content/
+.claude/

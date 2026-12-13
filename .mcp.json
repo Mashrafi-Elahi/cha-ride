@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "audio-hear": {
+      "command": "node",
+      "args": ["./tools/audio-mcp.mjs"]
+    }
+  }
+}

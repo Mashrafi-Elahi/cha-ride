@@ -1,0 +1,8 @@
+# Claude: skip generated and bulky files; edit src/ and rebuild instead
+dist/
+vendor/
+ref-thetearide/dist/
+shots/
+*.jpg
+*.png
+*.log
